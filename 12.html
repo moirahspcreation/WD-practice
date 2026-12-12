@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grid Media Query</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+        .item {
+            background: lightgreen;
+            padding: 20px;
+        }
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <div class="item">First</div>
+        <div class="item">Second</div>
+    </div>
+</body>
+</html>
