@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Media Queries</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #eeeeee;
+        }
+        .box {
+            padding: 30px;
+            background: lightblue;
+        }
+        @media (max-width: 768px) {
+            .box {
+                padding: 20px;
+                background: lightgreen;
+            }
+        }
+        @media (max-width: 480px) {
+            .box {
+                padding: 10px;
+                background: lightyellow;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Resize the browser window.</div>
+</body>
+</html>
