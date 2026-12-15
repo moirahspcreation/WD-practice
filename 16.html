@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hover and Animation</title>
+    <style>
+        .box {
+            width: 120px;
+            padding: 20px;
+            background: royalblue;
+            color: white;
+            transition: transform 0.3s;
+            animation: fade 2s infinite alternate;
+        }
+        .box:hover {
+            transform: scale(1.1);
+        }
+        @keyframes fade {
+            from {
+                opacity: 0.5;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">Hover Me</div>
+</body>
+</html>
